@@ -8,7 +8,7 @@ I am a self-taught coding hobbyist who has been doing this since 2005. I figured
 
 **What I Can Offer**
 - I'm 100% Independent: I don't answer to anyone, but I do have standards. I try to code as professionally as possible, but my idea of professional may differ from what you are used to.</br></br>
-- Project Work Ethic: Every project I code has been planned, outlined, and spitballed with both human and AI model collaborators. All projects are tested by both AI and Humans to give everyone a stable product.</br></br>
+- Project Work Ethic: Every project I code has been planned, outlined, and spitballed with both human and AI model collaborators. All projects are tested by both AI and humans to give everyone a stable product.</br></br>
 
 ---
 
