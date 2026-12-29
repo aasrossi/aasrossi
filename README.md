@@ -14,6 +14,14 @@ though, I haven't really set my sights that high yet 😉
 
 ---
 
+**What I've Built**
+
+- [NitroDock](https://github.com/aasrossi/NitroDock): A Windows OS dock built in C# with .NET 10 and SkiaSharp, complete with a Skin Editor and an Icon Editor so you can make it look exactly how you want.</br></br>
+- [MultiSteam](https://github.com/aasrossi/MultiSteam): Run two Steam accounts across two Windows user accounts on one (1) PC, with a VPN check before the second account ever launches.</br></br>
+- [WindowX](https://github.com/aasrossi/WindowX): A Windows OS (C#) utility that resizes and snaps windows to exact positions, rebuilding the classic Sizer 4.0 feature set for modern Windows.</br></br>
+
+---
+
 **Legal Disclaimer**
 - As mentioned, I am self-taught. With that, ALL of the software that I will release on GitHub is provided AS-IS under the GPL 3.0 license. I take no responsibility for damages: emotional distress from you, or corruption to your computer's hardware.</br></br>
 - On A More Serious Note: Nothing I create will destroy your computer, but I have to put this on here because there is always that one (1) person in the crowd that looks for things to sue about; Consider this a "Beware of Dog" sign on the front gate.</br></br>
