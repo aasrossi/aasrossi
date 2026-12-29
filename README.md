@@ -19,6 +19,7 @@ though, I haven't really set my sights that high yet 😉
 - [NitroDock](https://github.com/aasrossi/NitroDock): A Windows OS dock built in C# with .NET 10 and SkiaSharp, complete with a Skin Editor and an Icon Editor so you can make it look exactly how you want.</br></br>
 - [MultiSteam](https://github.com/aasrossi/MultiSteam): Run two Steam accounts across two Windows user accounts on one (1) PC, with a VPN check before the second account ever launches.</br></br>
 - [WindowX](https://github.com/aasrossi/WindowX): A Windows OS (C#) utility that resizes and snaps windows to exact positions, rebuilding the classic Sizer 4.0 feature set for modern Windows.</br></br>
+- [AgentRules](https://github.com/aasrossi/AgentRules): A .NET 10 (C#) MCP server and shared Rules Gate inspired by DoD and DoT software standards, built to keep AI coding assistants on track with strict chunk approvals, deterministic file checks, anti-loop stops, and a bounded Windows terminal.</br></br>
 
 ---
 
