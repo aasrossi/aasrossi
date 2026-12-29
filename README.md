@@ -2,7 +2,9 @@
 
 **Who's The Nobody**</br>
 
-I am a self-taught coding hobbyist who has been doing this since 2005. I figured since that is about the time I retired and became a gaming/ beach bum that I would use this hobby to keep my brain sharp; unfortunately, after years of scuba diving, a buildup of nitrogen in my system had other plans. So, with that said, I am here to put what little brain cells I have left to work in an effort to provide open-source software to the masses - though, I haven't really set my sights that high yet 😉
+I am a self-taught coding hobbyist who has been doing this since 2005. I figured since that is about the time I retired and became a gaming/ beach bum that I would use this hobby to keep my brain sharp; unfortunately, after years of scuba diving, a buildup of nitrogen in my system had other plans. So, with that said, I am here to put what little brain cells I have left to work in an effort to provide open-source software to the masses...<br>
+
+though, I haven't really set my sights that high yet 😉
 
 ---
 
