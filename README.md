@@ -15,7 +15,7 @@ though, I haven't really set my sights that high yet 😉
 ---
 
 **Legal Disclaimer**
-- As mentioned, I am self-taught. With that, ALL of the software that I will release on GitHub is provided AS-IS under the GPL 3.0 license. I take no responsibility for damages: emotional distress from you, or corruption to your computer's hard drive(s).</br></br>
+- As mentioned, I am self-taught. With that, ALL of the software that I will release on GitHub is provided AS-IS under the GPL 3.0 license. I take no responsibility for damages: emotional distress from you, or corruption to your computer's hardware.</br></br>
 - On A More Serious Note: Nothing I create will destroy your computer, but I have to put this on here because there is always that one (1) person in the crowd that looks for things to sue about; Consider this a "Beware of Dog" sign on the front gate.</br></br>
 
 <!--------------------------------------------------------------------------------------------------------------------------------
