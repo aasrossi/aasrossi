@@ -8,12 +8,6 @@ though, I haven't really set my sights that high yet 😉
 
 ---
 
-**What I Can Offer**
-- I'm 100% Independent: I don't answer to anyone, but I do have standards. I try to code as professionally as possible, but my idea of professional may differ from what you are used to.</br></br>
-- Project Work Ethic: Every project I code has been planned, outlined, and spitballed with both human and AI model collaborators. All projects are tested by both AI and humans to give everyone a stable product.</br></br>
-
----
-
 **What I've Built**
 
 - [NitroDock](https://github.com/aasrossi/NitroDock): A Windows OS dock built in C# with .NET 10 and SkiaSharp, complete with a Skin Editor and an Icon Editor so you can make it look exactly how you want.</br></br>
